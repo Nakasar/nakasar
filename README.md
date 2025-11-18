@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 ## Currently working on
-- [ERC3643 association](https://www.erc3643.org/) ([repo](https://github.com/ERC-3643/ERC-3643)) and [ONCHAINID](https://www.onchainid.com/) ([repo](https://github.com/onchain-id/solidity)).
-- [BREIGN Platform](https://breign.eu) for [InTech](https://intech.lu/).
-- [AVATAR platform](https://avatar.lu) for [InTech](https://intech.lu/).
-- A company blockchain custody infrastructure.
-- [TCG Collection tools](https://github.com/Nakasar/mtg-collection-tools) to track cards in collection, boosters stats, prices...
+- 🧠 [BREIGN Platform](https://breign.eu) (and the [AVATAR product](https://avatar.lu)) for [InTech](https://intech.lu/).
+- 🃏 [Joutes App](https://joutes.app) : a growing TCG/gaming tournament and league community platform.
+- 🃏 Tooling for TCG tournaments ([Star Wars Unlimited draft timer](https://swu-draft.nakasar.xyz/), AI augmented tools...)
+- 🌐 [ERC3643 association](https://www.erc3643.org/) ([repo](https://github.com/ERC-3643/ERC-3643)) and [ONCHAINID](https://www.onchainid.com/) ([repo](https://github.com/onchain-id/solidity)).
+- 🃏 [TCG Collection tools](https://github.com/Nakasar/mtg-collection-tools) to track cards in collection, boosters stats, prices...
 
 ## News!
 - [EIP-3643](https://eips.ethereum.org/EIPS/eip-3643) has been accepted to its final status!
