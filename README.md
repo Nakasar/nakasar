@@ -2,11 +2,12 @@
 
 ## Currently working on
 - 🧠 [BREIGN Platform](https://breign.eu) (and the [AVATAR product](https://avatar.lu)) for [InTech](https://intech.lu/).
-- 🃏 [Joutes App](https://joutes.app) : a growing TCG/gaming tournament and league community platform.
+- 🃏 [Joutes App](https://joutes.app) : a growing TCG/gaming tournament and league community platform. [Download it on the Play Store!](https://play.google.com/store/apps/details?id=app.joutes.mobile)
 - ✨ [Nexus Tools](https://tools.services.nexus) : a web app and desktop overlay app for Star Citizen.
 - 🎥 [Stream Regie](http://regie.joutes.app) : a control center for dynamic stream overlays.
 - 🃏 Tooling for TCG tournaments ([Star Wars Unlimited draft timer](https://swu-draft.nakasar.xyz/), AI augmented tools...)
 - 🌐 [ERC3643 association](https://www.erc3643.org/) ([repo](https://github.com/ERC-3643/ERC-3643)) and [ONCHAINID](https://www.onchainid.com/) ([repo](https://github.com/onchain-id/solidity)).
+- 👥 [GW2RP Nexus](https://www.gw2rp.eu/) a community roleplaying hub with event calendar, groups canvas collaborative boards, a world map and a simulated weather system. Paired with an in-game overlay.
 - 🃏 [TCG Collection tools](https://github.com/Nakasar/mtg-collection-tools) to track cards in collection, boosters stats, prices...
 
 ## News!
