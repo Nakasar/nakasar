@@ -9,7 +9,7 @@
 - 🃏 Tooling for TCG tournaments ([Star Wars Unlimited draft timer](https://swu-draft.nakasar.xyz/), AI augmented tools...)
 - 🌐 [ERC3643 association](https://www.erc3643.org/) ([repo](https://github.com/ERC-3643/ERC-3643)) and [ONCHAINID](https://www.onchainid.com/) ([repo](https://github.com/onchain-id/solidity)).
 - 👥 [GW2RP Nexus](https://www.gw2rp.eu/) a community roleplaying hub with event calendar, groups canvas collaborative boards, a world map and a simulated weather system. Paired with an in-game overlay.
-- 🌳 Sylvaë Ténébris, an original universe I'm expanding with many games (a RolePlaying game, a TCG, video games...), soon ready to be discovered!
+- 🌳 [Sylvaë Ténébris](https://www.sylvae-tenebris.fr/), an original universe I'm expanding with many games (a RolePlaying game, a TCG, video games...), soon ready to be discovered!
 - 👑 [LoreTale](https://www.loretale.app), a TCG where you try to bring your dynasty to the throne.
 - 🃏 [TCG Collection tools](https://github.com/Nakasar/mtg-collection-tools) to track cards in collection, boosters stats, prices...
 - 🧊 [Hytale Modding](https://github.com/Nakasar/hytale-modding) experimenting with Hytale Modding (recreating Guild Wars 2 fractals and more).
